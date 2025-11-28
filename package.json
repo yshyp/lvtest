@@ -1,0 +1,21 @@
+{
+    "name": "lvtest",
+    "version": "1.0.0",
+    "description": "Laravel + Vue CRUD Application",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "watch": "vite build --watch"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-vue": "^4.5.0",
+        "axios": "^1.6.0",
+        "laravel-vite-plugin": "^1.0.0",
+        "vite": "^5.0.0",
+        "vue": "^3.3.4"
+    },
+    "dependencies": {}
+}
+
